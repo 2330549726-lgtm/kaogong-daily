@@ -1,6 +1,6 @@
 var EMBEDDED_NEWS_DATA = {
-  "update_time": "2026-12-19 03:43:34",
-  "update_date": "2026-12-19",
+  "update_time": "2026-12-20 03:29:41",
+  "update_date": "2026-12-20",
   "history_dates": [
     "2026-12-18",
     "2026-12-17",
